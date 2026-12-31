@@ -110,6 +110,8 @@ chargemate/
 ├── service.sh           # Background service (auto-starts on boot)
 ├── config.sh            # User configuration — edit this file
 ├── action.sh            # Action button script (instant config reload)
+├── common.sh            # Device nodes and helpers shared by both scripts
+├── customize.sh         # Install script (keeps your config.sh on update)
 └── META-INF/
     └── com/google/android/
         ├── update-binary
