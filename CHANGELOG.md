@@ -1,3 +1,11 @@
+## v3.2 — Bug Fixes
+- Fixed Action button leaving old service copies running, or stopping another module's service
+- Fixed Action button always showing CHARGING, even when charging was paused
+- Fixed empty or invalid config values silently turning off the charging limit
+- Charging is now paused again if the system re-enables it above STOP
+- Your config.sh is now kept when the module is updated
+- Fixed the installer script
+
 ## v3.1 — Bug Fix
 - Fixed critical bug: charging not starting when charger reconnected at 85–95% range
 - Improved Action button status display — shows IDLE when charger disconnected
